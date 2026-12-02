@@ -25,7 +25,7 @@ this age — what belongs on my list?*
 | Breed–disease pairs | 636 |
 | OFA screening figures | 173 condition-level, 85 breed-level blocks |
 | OMIA gene assignments | 43 breed-confirmed, from 271 phene records |
-| Repo | `~/dog-breed-disease-timeline`, private on GitHub |
+| Repo | `~/Projects/dog-breed-disease-timeline`, private on GitHub |
 | Published | Claude Artifact, private, republished from `dist/artifact.html` |
 
 **What it contains per condition:** onset window in months, body system, clinical
